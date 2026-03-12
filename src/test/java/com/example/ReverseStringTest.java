@@ -1,3 +1,5 @@
+package com.example; // Must match the package above
+
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
 
